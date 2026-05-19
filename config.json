@@ -1,0 +1,8 @@
+{
+  "mode": "fisheye",
+  "board_width": 7,
+  "board_height": 10,
+  "cell_width_mm": 100.0,
+  "cell_height_mm": 100.0,
+  "images_glob": "testdata/*.png"
+}
